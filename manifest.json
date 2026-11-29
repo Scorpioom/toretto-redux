@@ -284,6 +284,30 @@
        "sha256": "880a124f849d201be5641f4aaca686bab821042572cf7c78b1709fe92a3b4c6d"
       }
      ]
+    },
+    "litter": {
+     "version": 1,
+     "size": 24429568,
+     "sha256": "46d0b2faf5da870e11c239f1024ef159b372e0dfa1302d21dca89027639012ea",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261129-2326/enhanced-litter.rpf",
+       "size": 24429568,
+       "sha256": "46d0b2faf5da870e11c239f1024ef159b372e0dfa1302d21dca89027639012ea"
+      }
+     ]
+    },
+    "shop_goods": {
+     "version": 1,
+     "size": 6760448,
+     "sha256": "32275e7815a93bcdd077d1e0d3b6f398b9ffdac9253272c279350f4e947cbd38",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261129-2326/enhanced-shop_goods.rpf",
+       "size": 6760448,
+       "sha256": "32275e7815a93bcdd077d1e0d3b6f398b9ffdac9253272c279350f4e947cbd38"
+      }
+     ]
     }
    },
    "packs": {
@@ -624,6 +648,30 @@
        "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261126-1806/legacy-map_ng.rpf",
        "size": 68429312,
        "sha256": "45b6d796d80cb23c3f68b7a7c933e3ce802017cdd149b3b789a705393e283396"
+      }
+     ]
+    },
+    "litter": {
+     "version": 1,
+     "size": 27342848,
+     "sha256": "27ba83458335d0de79a4f41494631a4640612c7c58fb2c47d89db4d8f2cb06f0",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261129-2326/legacy-litter.rpf",
+       "size": 27342848,
+       "sha256": "27ba83458335d0de79a4f41494631a4640612c7c58fb2c47d89db4d8f2cb06f0"
+      }
+     ]
+    },
+    "shop_goods": {
+     "version": 1,
+     "size": 9054208,
+     "sha256": "b6590f0b2c2dd8e0f97a0b87f87b52c63b4f45524c7f116e401b6a222396a3aa",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261129-2326/legacy-shop_goods.rpf",
+       "size": 9054208,
+       "sha256": "b6590f0b2c2dd8e0f97a0b87f87b52c63b4f45524c7f116e401b6a222396a3aa"
       }
      ]
     }
