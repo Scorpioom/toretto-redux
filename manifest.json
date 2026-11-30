@@ -22,14 +22,14 @@
      ]
     },
     "map": {
-     "version": 5,
-     "size": 127119360,
-     "sha256": "973e33ac3dc22020abf84080412490f6b09c2ba8fde7f90470ce27e32d591727",
+     "version": 6,
+     "size": 75536384,
+     "sha256": "bd47f975aaa71eca0e3f61f3726b1434bc82477962c28899abbbe8310af9cf0e",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261126-1806/enhanced-map.rpf",
-       "size": 127119360,
-       "sha256": "973e33ac3dc22020abf84080412490f6b09c2ba8fde7f90470ce27e32d591727"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261130-1225/enhanced-map.rpf",
+       "size": 75536384,
+       "sha256": "bd47f975aaa71eca0e3f61f3726b1434bc82477962c28899abbbe8310af9cf0e"
       }
      ]
     },
@@ -376,14 +376,14 @@
   "legacy": {
    "assets": {
     "map": {
-     "version": 5,
-     "size": 67574784,
-     "sha256": "4cce85e0de63c5dffaa171f3b35917a5b2dfd0a8301fab85a31bda71b3e69236",
+     "version": 6,
+     "size": 65253376,
+     "sha256": "7e938aede60bdbcab0091dceb296266a24a539062a932c8f1eaec1475854d3a7",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261126-1806/legacy-map.rpf",
-       "size": 67574784,
-       "sha256": "4cce85e0de63c5dffaa171f3b35917a5b2dfd0a8301fab85a31bda71b3e69236"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261130-1225/legacy-map.rpf",
+       "size": 65253376,
+       "sha256": "7e938aede60bdbcab0091dceb296266a24a539062a932c8f1eaec1475854d3a7"
       }
      ]
     },
@@ -460,14 +460,14 @@
      ]
     },
     "gun_themes": {
-     "version": 5,
-     "size": 318640640,
-     "sha256": "7d3c2679650af0c22d56b372100852b8988495f6a2ce7d2647e85edf5f1f512d",
+     "version": 6,
+     "size": 316243968,
+     "sha256": "6c0bec7e76a4906e22494ec6da034886de47e4bbffa332e50831beaafdf619f1",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261119-1234/legacy-gun_themes.rpf",
-       "size": 318640640,
-       "sha256": "7d3c2679650af0c22d56b372100852b8988495f6a2ce7d2647e85edf5f1f512d"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261130-1225/legacy-gun_themes.rpf",
+       "size": 316243968,
+       "sha256": "6c0bec7e76a4906e22494ec6da034886de47e4bbffa332e50831beaafdf619f1"
       }
      ]
     },
@@ -496,122 +496,122 @@
      ]
     },
     "gun_theme_black_blue": {
-     "version": 2,
-     "size": 95849472,
-     "sha256": "2b9cace9355e95f80d59117f00ed9a4fa2829d68b82de5ad56673382c3cab433",
+     "version": 3,
+     "size": 97678336,
+     "sha256": "19d3347e4d832cf3d8aa105f84b0e1e15e6fca1e4a60838b729716712145ddf2",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261119-1234/legacy-gun_theme_black_blue.rpf",
-       "size": 95849472,
-       "sha256": "2b9cace9355e95f80d59117f00ed9a4fa2829d68b82de5ad56673382c3cab433"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261130-1225/legacy-gun_theme_black_blue.rpf",
+       "size": 97678336,
+       "sha256": "19d3347e4d832cf3d8aa105f84b0e1e15e6fca1e4a60838b729716712145ddf2"
       }
      ]
     },
     "gun_theme_black_purple": {
-     "version": 2,
-     "size": 97858560,
-     "sha256": "d0d34165721cfbd0f413f0abce7ac8057c114eea40f1200a143748df6c4bd828",
+     "version": 3,
+     "size": 98062848,
+     "sha256": "23ccfdf4046fc65786344c9a05c5915f0c5465d07c9a6b8be0213e5ea9f5b450",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261119-1234/legacy-gun_theme_black_purple.rpf",
-       "size": 97858560,
-       "sha256": "d0d34165721cfbd0f413f0abce7ac8057c114eea40f1200a143748df6c4bd828"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261130-1225/legacy-gun_theme_black_purple.rpf",
+       "size": 98062848,
+       "sha256": "23ccfdf4046fc65786344c9a05c5915f0c5465d07c9a6b8be0213e5ea9f5b450"
       }
      ]
     },
     "gun_theme_black_white": {
-     "version": 2,
-     "size": 90541056,
-     "sha256": "b4d5f3834371f3c2e025320e09e783c2b54e7dae8371a042f5aeb5711e937670",
+     "version": 3,
+     "size": 90529792,
+     "sha256": "a04b49c0ba121f5631f2d3570d70cd12451c5b94c93d4cbf5ab216fa1e9ef679",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261119-1234/legacy-gun_theme_black_white.rpf",
-       "size": 90541056,
-       "sha256": "b4d5f3834371f3c2e025320e09e783c2b54e7dae8371a042f5aeb5711e937670"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261130-1225/legacy-gun_theme_black_white.rpf",
+       "size": 90529792,
+       "sha256": "a04b49c0ba121f5631f2d3570d70cd12451c5b94c93d4cbf5ab216fa1e9ef679"
       }
      ]
     },
     "gun_theme_fire": {
-     "version": 2,
-     "size": 129479168,
-     "sha256": "adf44220d61412dde60c21a4cd96c585355d7507187b2f0f72f7517577abfbfb",
+     "version": 3,
+     "size": 128299520,
+     "sha256": "2eaf347f4ef0e0d1f7192642dd3bf98a7e931475a81b5fa91de5ad10a2fdb90e",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261119-1234/legacy-gun_theme_fire.rpf",
-       "size": 129479168,
-       "sha256": "adf44220d61412dde60c21a4cd96c585355d7507187b2f0f72f7517577abfbfb"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261130-1225/legacy-gun_theme_fire.rpf",
+       "size": 128299520,
+       "sha256": "2eaf347f4ef0e0d1f7192642dd3bf98a7e931475a81b5fa91de5ad10a2fdb90e"
       }
      ]
     },
     "gun_theme_graphite": {
-     "version": 2,
-     "size": 108615168,
-     "sha256": "6310e86b40946db3499ff330ab3fde59aaa78d93b7902f299217d38b262d6f19",
+     "version": 3,
+     "size": 109417472,
+     "sha256": "7410b53cbc973da85df6c262b27d4563652ffdcd0a66f0c04f5711ad089f3ca8",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261119-1234/legacy-gun_theme_graphite.rpf",
-       "size": 108615168,
-       "sha256": "6310e86b40946db3499ff330ab3fde59aaa78d93b7902f299217d38b262d6f19"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261130-1225/legacy-gun_theme_graphite.rpf",
+       "size": 109417472,
+       "sha256": "7410b53cbc973da85df6c262b27d4563652ffdcd0a66f0c04f5711ad089f3ca8"
       }
      ]
     },
     "gun_theme_ice": {
-     "version": 2,
-     "size": 120032768,
-     "sha256": "97cae714807137277fb16f1c2efdb1df2c1ed2d4d0479c5918b3ad2e1d4773ec",
+     "version": 3,
+     "size": 120261632,
+     "sha256": "0e9f20e9c4558b76eaa4660b7cc4d606acf3672eef6c6391b561d6cffac41bf6",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261119-1234/legacy-gun_theme_ice.rpf",
-       "size": 120032768,
-       "sha256": "97cae714807137277fb16f1c2efdb1df2c1ed2d4d0479c5918b3ad2e1d4773ec"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261130-1225/legacy-gun_theme_ice.rpf",
+       "size": 120261632,
+       "sha256": "0e9f20e9c4558b76eaa4660b7cc4d606acf3672eef6c6391b561d6cffac41bf6"
       }
      ]
     },
     "gun_theme_purple": {
-     "version": 2,
-     "size": 125109760,
-     "sha256": "88aba04f6d3ee15eb8c5d9a12c32346d3f12da1fd9fa37f178ad776684d19a11",
+     "version": 3,
+     "size": 122070016,
+     "sha256": "95a07b75d774dafc912e12fad7a9ba33f5b00722715f47b0bb5a4e12a0fd4569",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261119-1234/legacy-gun_theme_purple.rpf",
-       "size": 125109760,
-       "sha256": "88aba04f6d3ee15eb8c5d9a12c32346d3f12da1fd9fa37f178ad776684d19a11"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261130-1225/legacy-gun_theme_purple.rpf",
+       "size": 122070016,
+       "sha256": "95a07b75d774dafc912e12fad7a9ba33f5b00722715f47b0bb5a4e12a0fd4569"
       }
      ]
     },
     "gun_theme_rose_gold": {
-     "version": 2,
-     "size": 130959872,
-     "sha256": "6dbfd12965717a479aa44828065709956c1d5d77e38e13809e3b7aa70efb72f4",
+     "version": 3,
+     "size": 129783808,
+     "sha256": "f1cd4b7735a7ca9a4e976fb1f21978b9d77a7941696ccc55002558abcccb2840",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261119-1234/legacy-gun_theme_rose_gold.rpf",
-       "size": 130959872,
-       "sha256": "6dbfd12965717a479aa44828065709956c1d5d77e38e13809e3b7aa70efb72f4"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261130-1225/legacy-gun_theme_rose_gold.rpf",
+       "size": 129783808,
+       "sha256": "f1cd4b7735a7ca9a4e976fb1f21978b9d77a7941696ccc55002558abcccb2840"
       }
      ]
     },
     "gun_theme_silver": {
-     "version": 2,
-     "size": 129585152,
-     "sha256": "85161286fb07b9b1fe625bd1e7f566f2ae9bd686bba62bf3ecf83f51b7d408a6",
+     "version": 3,
+     "size": 127488512,
+     "sha256": "d43cc083fe5612a70cbd491c9d572ead9337497ad977334eec1ee24a37ee0ef0",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261119-1234/legacy-gun_theme_silver.rpf",
-       "size": 129585152,
-       "sha256": "85161286fb07b9b1fe625bd1e7f566f2ae9bd686bba62bf3ecf83f51b7d408a6"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261130-1225/legacy-gun_theme_silver.rpf",
+       "size": 127488512,
+       "sha256": "d43cc083fe5612a70cbd491c9d572ead9337497ad977334eec1ee24a37ee0ef0"
       }
      ]
     },
     "gun_theme_toxic": {
-     "version": 2,
-     "size": 96668160,
-     "sha256": "d278ecc048a214f8ba781d4a935a36370bc30e5f5332f1f53b4b65d75761b156",
+     "version": 3,
+     "size": 96995328,
+     "sha256": "8b9cebb6f14005484e02d89567dd110c78cdddd6aa254aa9bfdcb34a6ab68d00",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261119-1234/legacy-gun_theme_toxic.rpf",
-       "size": 96668160,
-       "sha256": "d278ecc048a214f8ba781d4a935a36370bc30e5f5332f1f53b4b65d75761b156"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261130-1225/legacy-gun_theme_toxic.rpf",
+       "size": 96995328,
+       "sha256": "8b9cebb6f14005484e02d89567dd110c78cdddd6aa254aa9bfdcb34a6ab68d00"
       }
      ]
     },
@@ -640,14 +640,14 @@
      ]
     },
     "map_ng": {
-     "version": 2,
-     "size": 68429312,
-     "sha256": "45b6d796d80cb23c3f68b7a7c933e3ce802017cdd149b3b789a705393e283396",
+     "version": 3,
+     "size": 65966592,
+     "sha256": "80adbe7422f398fce9cac800a6cd76c0ae8f34186d5cc41c684f484ff1efd4a7",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261126-1806/legacy-map_ng.rpf",
-       "size": 68429312,
-       "sha256": "45b6d796d80cb23c3f68b7a7c933e3ce802017cdd149b3b789a705393e283396"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261130-1225/legacy-map_ng.rpf",
+       "size": 65966592,
+       "sha256": "80adbe7422f398fce9cac800a6cd76c0ae8f34186d5cc41c684f484ff1efd4a7"
       }
      ]
     },
