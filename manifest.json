@@ -320,6 +320,18 @@
        "sha256": "4882964ff41beb4358e4dcd72a70076b8d6566a18c0530a07f4483789ef9f5dc"
       }
      ]
+    },
+    "gun_theme_redux": {
+     "version": 1,
+     "size": 100760576,
+     "sha256": "5f809eb7275b34905af98649a39bf426ee622b0e83c0b9f1cb66300623b101ed",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261201-1510/enhanced-gun_theme_redux.rpf",
+       "size": 100760576,
+       "sha256": "5f809eb7275b34905af98649a39bf426ee622b0e83c0b9f1cb66300623b101ed"
+      }
+     ]
     }
    },
    "packs": {
@@ -708,6 +720,18 @@
        "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261201-0334/legacy-roads_ua.rpf",
        "size": 869018624,
        "sha256": "690fd759f1564ff41ecd458193f55a01fe8f36d291c7a98e65034ab2c5b01698"
+      }
+     ]
+    },
+    "gun_theme_redux": {
+     "version": 1,
+     "size": 102064640,
+     "sha256": "69abbce97c46449b9296228c26d93c55eaeca373b69d460eeef81b3a1219d825",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261201-1510/legacy-gun_theme_redux.rpf",
+       "size": 102064640,
+       "sha256": "69abbce97c46449b9296228c26d93c55eaeca373b69d460eeef81b3a1219d825"
       }
      ]
     }
