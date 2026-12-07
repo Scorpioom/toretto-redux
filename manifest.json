@@ -664,14 +664,14 @@
      ]
     },
     "map_ng": {
-     "version": 5,
-     "size": 41011712,
-     "sha256": "6fcf09b5b350873ca09d141d9c2b69c5e2567f370828011f73bcb6e5b74dacbe",
+     "version": 6,
+     "size": 62561792,
+     "sha256": "5575f8852256050611c6c5ef97d8900fee8073466c5611082a4a006c3abdae9d",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261201-0159/legacy-map_ng.rpf",
-       "size": 41011712,
-       "sha256": "6fcf09b5b350873ca09d141d9c2b69c5e2567f370828011f73bcb6e5b74dacbe"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261207-2217/legacy-map_ng.rpf",
+       "size": 62561792,
+       "sha256": "5575f8852256050611c6c5ef97d8900fee8073466c5611082a4a006c3abdae9d"
       }
      ]
     },
