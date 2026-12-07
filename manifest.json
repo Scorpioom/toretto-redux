@@ -1,10 +1,10 @@
 {
  "app": {
-  "version": "1.0.43",
-  "notes": "**Toretto Redux 1.0.43**\n\n- У меню — Telegram-бот: новини про оновлення, повідомлення про помилки та ідеї / в меню — Telegram-бот: новости об обновлениях, сообщения об ошибках и идеи.\n",
-  "size": 129426378,
-  "sha256": "8127010b03635706ebaa9fa1bc22c7e0bb2196c4b5a95a697d477f25f469cddc",
-  "url": "https://github.com/Scorpioom/toretto-redux/releases/download/app-1.0.43/Toretto-Redux-Setup.exe"
+  "version": "1.0.44",
+  "notes": "**Toretto Redux 1.0.44**\n\n- Зима: сніг удень більше не сліпить — для снігової погоди трохи знижено яскравість, світло неба й сонця (ніч без змін) / зима: снег днём больше не слепит — для снежной погоды немного снижены яркость, свет неба и солнца (ночь без изменений).\n",
+  "size": 129952024,
+  "sha256": "78f7eb041e2b193a9fb3a73e03f56322c450ebaca87f8a4a1147cf981fa7a9f1",
+  "url": "https://github.com/Scorpioom/toretto-redux/releases/download/app-1.0.44/Toretto-Redux-Setup.exe"
  },
  "editions": {
   "enhanced": {
