@@ -890,6 +890,66 @@
        "sha256": "18ebedc53b31cde8456e79df7189751ea2b929d12014523dfef4c90d52f4160d"
       }
      ]
+    },
+    "roads_1": {
+     "version": 1,
+     "size": 1668736512,
+     "sha256": "ff7fd4fffe645948be784404d66d68572500ff3309b06dc0baf0bca7451a9c78",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261219-1143/legacy-roads_1.rpf",
+       "size": 1668736512,
+       "sha256": "ff7fd4fffe645948be784404d66d68572500ff3309b06dc0baf0bca7451a9c78"
+      }
+     ]
+    },
+    "roads_2": {
+     "version": 1,
+     "size": 1667080192,
+     "sha256": "4a1e4f7f4a4447741fdba9203e969ae4bea274ebf011edc14273b5365306012c",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261219-1143/legacy-roads_2.rpf",
+       "size": 1667080192,
+       "sha256": "4a1e4f7f4a4447741fdba9203e969ae4bea274ebf011edc14273b5365306012c"
+      }
+     ]
+    },
+    "roads_3": {
+     "version": 1,
+     "size": 1664166912,
+     "sha256": "6c54530c4f010ec8edacd0683978a4a7fbfda3bb15b29c6821360953e65ee88b",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261219-1143/legacy-roads_3.rpf",
+       "size": 1664166912,
+       "sha256": "6c54530c4f010ec8edacd0683978a4a7fbfda3bb15b29c6821360953e65ee88b"
+      }
+     ]
+    },
+    "roads_4": {
+     "version": 1,
+     "size": 1657016832,
+     "sha256": "c08ca587c1b0b7ab8baf0772e89fb77f8f760e0f358bd48c496dd2c2713b4d71",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261219-1143/legacy-roads_4.rpf",
+       "size": 1657016832,
+       "sha256": "c08ca587c1b0b7ab8baf0772e89fb77f8f760e0f358bd48c496dd2c2713b4d71"
+      }
+     ]
+    },
+    "sky": {
+     "version": 1,
+     "size": 259584,
+     "sha256": "4994c7f09d1e50cba117672f807398225c4431d83675bb4d71357038ba6d4359",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261219-1143/legacy-sky.rpf",
+       "size": 259584,
+       "sha256": "4994c7f09d1e50cba117672f807398225c4431d83675bb4d71357038ba6d4359"
+      }
+     ]
     }
    }
   }
