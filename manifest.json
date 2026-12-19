@@ -46,14 +46,14 @@
      ]
     },
     "radar": {
-     "version": 9,
-     "size": 6973440,
-     "sha256": "11469de677031f78667d0c067c5cc6a811845b05ce33d78c797d2c8587dc85e4",
+     "version": 10,
+     "size": 6659072,
+     "sha256": "24490098861004d42d792e76f3a89b2d13a0d2c034cf57c7f4d8df0dd875474c",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261111-0006/enhanced-radar.rpf",
-       "size": 6973440,
-       "sha256": "11469de677031f78667d0c067c5cc6a811845b05ce33d78c797d2c8587dc85e4"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261219-1620/enhanced-radar.rpf",
+       "size": 6659072,
+       "sha256": "24490098861004d42d792e76f3a89b2d13a0d2c034cf57c7f4d8df0dd875474c"
       }
      ]
     },
@@ -424,14 +424,14 @@
      ]
     },
     "radar": {
-     "version": 9,
-     "size": 6976000,
-     "sha256": "f35154c993233e2c9784da05057cec7b4fe4143516b2479bc57c6fed5eab12e8",
+     "version": 10,
+     "size": 6661632,
+     "sha256": "65b94f3f452b04bbb6c2fea5151bc4f52c59572bd8cf5d7995ad2d1c388e1717",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261111-0006/legacy-radar.rpf",
-       "size": 6976000,
-       "sha256": "f35154c993233e2c9784da05057cec7b4fe4143516b2479bc57c6fed5eab12e8"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261219-1620/legacy-radar.rpf",
+       "size": 6661632,
+       "sha256": "65b94f3f452b04bbb6c2fea5151bc4f52c59572bd8cf5d7995ad2d1c388e1717"
       }
      ]
     },
