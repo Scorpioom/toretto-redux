@@ -1,0 +1,28 @@
+Toretto Redux — © Scorpi, 2026. Усі права захищено / Все права защищены / All rights reserved.
+
+УКР
+Програма Toretto Redux, її код, а також створені й оброблені нами текстури, моделі, звуки та налаштування (дороги, небо,
+HD-будинки, ліхтарі, ганпаки та інше, що програма завантажує й встановлює) — наша робота.
+Дозволено: встановлювати й використовувати їх для власної гри через програму Toretto Redux.
+Заборонено без письмового дозволу автора: копіювати, переносити чи вбудовувати ці файли в інші редукси, збірки, моди
+чи програми; поширювати, продавати або видавати їх за свою роботу; розбирати й розшифровувати завантаження програми.
+Наші файли мають приховане цифрове маркування, за яким ми можемо довести їхнє походження.
+GTA та Grand Theft Auto — товарні знаки Take-Two Interactive; програма не пов'язана з Rockstar Games.
+
+РУС
+Программа Toretto Redux, её код, а также созданные и обработанные нами текстуры, модели, звуки и настройки (дороги, небо,
+HD-здания, фонари, ганпаки и прочее, что программа загружает и устанавливает) — наша работа.
+Разрешено: устанавливать и использовать их для своей игры через программу Toretto Redux.
+Запрещено без письменного разрешения автора: копировать, переносить или встраивать эти файлы в другие редуксы, сборки,
+моды или программы; распространять, продавать или выдавать их за свою работу; разбирать и расшифровывать загрузки программы.
+Наши файлы имеют скрытую цифровую маркировку, по которой мы можем доказать их происхождение.
+GTA и Grand Theft Auto — товарные знаки Take-Two Interactive; программа не связана с Rockstar Games.
+
+ENG
+Toretto Redux, its code and the textures, models, sounds and settings we created or processed (roads, sky, HD buildings,
+street lights, gun packs and everything else the program downloads and installs) are our work.
+Allowed: installing and using them for your own game through the Toretto Redux program.
+Not allowed without the author's written permission: copying, moving or embedding these files into other redux packs,
+builds, mods or programs; redistributing, selling or presenting them as your own work; unpacking or decrypting the
+program's downloads. Our files carry a hidden digital mark that proves their origin.
+GTA and Grand Theft Auto are trademarks of Take-Two Interactive; this program is not affiliated with Rockstar Games.
