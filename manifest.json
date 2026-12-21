@@ -892,50 +892,50 @@
      ]
     },
     "roads_1": {
-     "version": 1,
-     "size": 1668736512,
-     "sha256": "ff7fd4fffe645948be784404d66d68572500ff3309b06dc0baf0bca7451a9c78",
+     "version": 2,
+     "size": 1300614144,
+     "sha256": "82f33191fa892cdcbe169f8a096a3231a74d386dc86c74a749ba57cd7cb56802",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261219-1143/legacy-roads_1.rpf",
-       "size": 1668736512,
-       "sha256": "ff7fd4fffe645948be784404d66d68572500ff3309b06dc0baf0bca7451a9c78"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261221-2103/legacy-roads_1.rpf",
+       "size": 1300614144,
+       "sha256": "82f33191fa892cdcbe169f8a096a3231a74d386dc86c74a749ba57cd7cb56802"
       }
      ]
     },
     "roads_2": {
-     "version": 1,
-     "size": 1667080192,
-     "sha256": "4a1e4f7f4a4447741fdba9203e969ae4bea274ebf011edc14273b5365306012c",
+     "version": 2,
+     "size": 1298368512,
+     "sha256": "b6861ebd433384a7964df8dcc9575ab133e8c45998e706e64152330fe1cfb253",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261219-1143/legacy-roads_2.rpf",
-       "size": 1667080192,
-       "sha256": "4a1e4f7f4a4447741fdba9203e969ae4bea274ebf011edc14273b5365306012c"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261221-2103/legacy-roads_2.rpf",
+       "size": 1298368512,
+       "sha256": "b6861ebd433384a7964df8dcc9575ab133e8c45998e706e64152330fe1cfb253"
       }
      ]
     },
     "roads_3": {
-     "version": 1,
-     "size": 1664166912,
-     "sha256": "6c54530c4f010ec8edacd0683978a4a7fbfda3bb15b29c6821360953e65ee88b",
+     "version": 2,
+     "size": 1297294336,
+     "sha256": "d2468989e6f77c6514062a8393fa31afb153693aa46e758148f296270f5c5e01",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261219-1143/legacy-roads_3.rpf",
-       "size": 1664166912,
-       "sha256": "6c54530c4f010ec8edacd0683978a4a7fbfda3bb15b29c6821360953e65ee88b"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261221-2103/legacy-roads_3.rpf",
+       "size": 1297294336,
+       "sha256": "d2468989e6f77c6514062a8393fa31afb153693aa46e758148f296270f5c5e01"
       }
      ]
     },
     "roads_4": {
-     "version": 1,
-     "size": 1657016832,
-     "sha256": "c08ca587c1b0b7ab8baf0772e89fb77f8f760e0f358bd48c496dd2c2713b4d71",
+     "version": 2,
+     "size": 1290212352,
+     "sha256": "a101e6c3aa20a142a833fad946fd1d2c3ca1e97cfb5f129e83865e919dd49b31",
      "parts": [
       {
-       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261219-1143/legacy-roads_4.rpf",
-       "size": 1657016832,
-       "sha256": "c08ca587c1b0b7ab8baf0772e89fb77f8f760e0f358bd48c496dd2c2713b4d71"
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261221-2103/legacy-roads_4.rpf",
+       "size": 1290212352,
+       "sha256": "a101e6c3aa20a142a833fad946fd1d2c3ca1e97cfb5f129e83865e919dd49b31"
       }
      ]
     },
