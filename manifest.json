@@ -950,6 +950,18 @@
        "sha256": "4994c7f09d1e50cba117672f807398225c4431d83675bb4d71357038ba6d4359"
       }
      ]
+    },
+    "bone_guns": {
+     "version": 1,
+     "size": 414252032,
+     "sha256": "569ea9519a6fc4b459c8279725bc0448275abc4d2befff4efe08b2d5046ed396",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261221-2255/legacy-bone_guns.rpf",
+       "size": 414252032,
+       "sha256": "569ea9519a6fc4b459c8279725bc0448275abc4d2befff4efe08b2d5046ed396"
+      }
+     ]
     }
    }
   }
