@@ -1082,6 +1082,18 @@
        "sha256": "86d3c38f8329b150dc841741820caf685b637cb04c580ae5fbf81adda1032aa9"
       }
      ]
+    },
+    "gun_theme_bone": {
+     "version": 1,
+     "size": 235791360,
+     "sha256": "e41e34d805b1a2a2bf36c89504c2aa9516978e73bab135350a45f779c37a66cb",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261223-1435/legacy-gun_theme_bone.rpf",
+       "size": 235791360,
+       "sha256": "e41e34d805b1a2a2bf36c89504c2aa9516978e73bab135350a45f779c37a66cb"
+      }
+     ]
     }
    }
   }
