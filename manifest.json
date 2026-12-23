@@ -998,6 +998,90 @@
        "sha256": "c683519d3acf50562fbfdfed87c9bd8f85a9ec6c14a21a10bda7e5e3c448f5d6"
       }
      ]
+    },
+    "hd3_1": {
+     "version": 1,
+     "size": 1542877696,
+     "sha256": "b4fd72d0a88c4ae1ad18a15587c3a0851f618434f4b4d8c87bd86f280709ac91",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261223-1254/legacy-hd3_1.rpf",
+       "size": 1542877696,
+       "sha256": "b4fd72d0a88c4ae1ad18a15587c3a0851f618434f4b4d8c87bd86f280709ac91"
+      }
+     ]
+    },
+    "hd3_2": {
+     "version": 1,
+     "size": 1547091456,
+     "sha256": "4f2b45614da4feef90342f9893fbaa5c518329939077f7db99518ba6847c28fb",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261223-1254/legacy-hd3_2.rpf",
+       "size": 1547091456,
+       "sha256": "4f2b45614da4feef90342f9893fbaa5c518329939077f7db99518ba6847c28fb"
+      }
+     ]
+    },
+    "hd3_3": {
+     "version": 1,
+     "size": 1541428224,
+     "sha256": "d13213760fce02db006436f9285cda2fd92e6e4324b28ebd7d007a79684de987",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261223-1254/legacy-hd3_3.rpf",
+       "size": 1541428224,
+       "sha256": "d13213760fce02db006436f9285cda2fd92e6e4324b28ebd7d007a79684de987"
+      }
+     ]
+    },
+    "hd3_4": {
+     "version": 1,
+     "size": 1534011392,
+     "sha256": "acb49085e2074fe5b5b7fcbb2a0abaf62a25746e7c671b72a4424fc9b515addd",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261223-1254/legacy-hd3_4.rpf",
+       "size": 1534011392,
+       "sha256": "acb49085e2074fe5b5b7fcbb2a0abaf62a25746e7c671b72a4424fc9b515addd"
+      }
+     ]
+    },
+    "hd3_5": {
+     "version": 1,
+     "size": 1530462208,
+     "sha256": "6eef01ba78cf64073f2fbe29fb1e9966fc45489901b35e99ecaf0a303e92d7fb",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261223-1254/legacy-hd3_5.rpf",
+       "size": 1530462208,
+       "sha256": "6eef01ba78cf64073f2fbe29fb1e9966fc45489901b35e99ecaf0a303e92d7fb"
+      }
+     ]
+    },
+    "hd3_6": {
+     "version": 1,
+     "size": 1531716096,
+     "sha256": "e8588511ec493f881ef7aec65d7777a2f651f9a1b70e34ba7e1adc2b31ce9f58",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261223-1254/legacy-hd3_6.rpf",
+       "size": 1531716096,
+       "sha256": "e8588511ec493f881ef7aec65d7777a2f651f9a1b70e34ba7e1adc2b31ce9f58"
+      }
+     ]
+    },
+    "hd_props": {
+     "version": 1,
+     "size": 959354368,
+     "sha256": "86d3c38f8329b150dc841741820caf685b637cb04c580ae5fbf81adda1032aa9",
+     "parts": [
+      {
+       "url": "https://github.com/Scorpioom/toretto-redux/releases/download/data-20261223-1254/legacy-hd_props.rpf",
+       "size": 959354368,
+       "sha256": "86d3c38f8329b150dc841741820caf685b637cb04c580ae5fbf81adda1032aa9"
+      }
+     ]
     }
    }
   }
